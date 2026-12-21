@@ -1,0 +1,8 @@
+{
+  "key.dustclient.module.auto_sprint": "Toggle Auto Sprint",
+  "key.dustclient.module.trigger_bot": "Toggle Trigger Bot",
+  "key.dustclient.module.aim_assist": "Toggle Aim Assist",
+  "key.dustclient.module.kill_aura": "Toggle Kill Aura",
+  "key.dustclient.module.entity_esp": "Toggle Entity ESP",
+  "key.dustclient.clickgui": "Open ClickGUI"
+}
