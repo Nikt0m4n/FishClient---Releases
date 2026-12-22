@@ -1,4 +1,4 @@
-# DustClient
+# FishClient
 
 ## Setup
 
